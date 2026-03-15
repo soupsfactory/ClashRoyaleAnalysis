@@ -1,0 +1,31 @@
+card,cost,hit speed,first hit speed,speed,deploy time,range,projectile speed,target,count,transport,type,rarity,level,hitpoints,damage,damage - spirit,damage per second,power shot damage,power shot damage per second,splash radius,area damage,boosted damage per second,max hitpoints,healing per pulse,healing per second,bounce damage,projectile range,shield hitpoints,charge damage,stun duration,projectile radius,ranged damage,big spark damage,big spark crown tower damage,small spark damage,small spark crown tower damage,spark damage per second,spark crown tower damage per second,freeze duration,ice blast damage,recoil damage,range(numbers),target(numbers)
+Archers,3,0.9 sec,0.5 sec,Medium (60),1 sec,5,600,Air & Ground,x2,Ground,Troop,Common,11,304,112,,124,,,,,,,,,,,,,,,,,,,,,,,,,5,200
+Archers/Evolution,3,0.9 sec,0.5 sec,Medium (60),1 sec,6,600,Air & Ground,x2,Ground,Troop,Common,11,304,112,,124,168,186,,,,,,,,,,,,,,,,,,,,,,,6,200
+Barbarians,5,1.3 sec,0.4 sec,Medium (60),1 sec,Melee: Short (0.7),,Ground,x5,Ground,Troop,Common,11,670,192,,147,,,,,,,,,,,,,,,,,,,,,,,,,0.7,100
+Barbarians/Evolution,5,1.3 sec,0.4 sec,Medium (60),1 sec,Melee: Short (0.7),,Ground,x5,Ground,Troop,Common,11,737,192,,147,,,,,199,,,,,,,,,,,,,,,,,,,,0.7,100
+Bats,2,1.3 sec,0.6 sec,Very Fast (120),1 sec,Melee: Medium (1.2),,Air & Ground,x5,Air,Troop,Common,11,81,81,,62,,,,,,,,,,,,,,,,,,,,,,,,,1.2,200
+Bats/Evolution,2,1.3 sec,0.6 sec,Very Fast (120),1 sec,Melee: Medium (1.2),,Air & Ground,x5,Air,Troop,Common,11,122,81,,62,,,,,,244,38,76,,,,,,,,,,,,,,,,,1.2,200
+Berserker,2,0.6 sec,0.2 sec,Fast (90),1 sec,Melee: Short (0.8),,Ground,x1,Ground,Troop,Common,11,896,102,,170,,,,,,,,,,,,,,,,,,,,,,,,,0.8,100
+Bomber,2,1.8 sec,0.2 sec,Medium (60),1 sec,4.5,400,Ground,x1,Ground,Troop,Common,11,304,,,125,,,1.5,225,,,,,,,,,,,,,,,,,,,,,4.5,100
+Bomber/Evolution,2,1.8 sec,0.2 sec,Medium (60),1 sec,4.5,400,Ground,x1,Ground,Troop,Common,11,332,,,125,,,1.5,225,,,,,225,,,,,,,,,,,,,,,,4.5,100
+Electro Spirit,1,,,Very Fast (120),1 sec,2.5,,Air & Ground,x1,Ground,Troop,Common,11,230,99 x9,891,,,,,,,,,,,,,,0.5 sec,,,,,,,,,,,,2.5,200
+Elite Barbarians,6,1.4 sec,0.5 sec,Fast (90),1 sec,Melee: Medium (1.2),,Ground,x2,Ground,Troop,Common,11,"1,341",384,,274,,,,,,,,,,,,,,,,,,,,,,,,,1.2,100
+Fire Spirit,1,,,Very Fast (120),1 sec,2.5,,Air & Ground,x1,Ground,Troop,Common,11,230,,,,,,2.3,207,,,,,,,,,,,,,,,,,,,,,2.5,200
+Firecracker,3,3 sec,0.65 sec,Fast (90),1 sec,6,550,Air & Ground,x1,Ground,Troop,Common,11,304,,,106,,,,320,,,,,,11,,,,0.4,,,,,,,,,,,6,200
+Firecracker/Evolution,3,3 sec,0.65 sec,Fast (90),1 sec,6,550,Air & Ground,x1,Ground,Troop,Common,11,304,,,106,,,,,,,,,,11,,,,0.4,320,576,180,480,150,192,60,,,,6,200
+Goblins,2,1.1 sec,0.6 sec,Very Fast (120),1 sec,Melee: Short (0.5),,Ground,x4,Ground,Troop,Common,11,202,120,,109,,,,,,,,,,,,,,,,,,,,,,,,,0.5,100
+Ice Spirit,1,,,Very Fast (120),1 sec,2.5,,Air & Ground,,Ground,Troop,Common,11,230,,,,,,1.5,110,,,,,,,,,,,,,,,,,,1.2 sec,,,2.5,200
+Ice Spirit/Evolution,1,,,Very Fast (120),1 sec,2.5,,Air & Ground,,Ground,Troop,Common,11,230,,,,,,2,110,,,,,,,,,,,,,,,,,,1.1 sec,110,,2.5,200
+Knight,3,1.2 sec,0.5 sec,Medium (60),1 sec,Melee: Medium (1.2),,Ground,x1,Ground,Troop,Common,11,"1,766",202,,168,,,,,,,,,,,,,,,,,,,,,,,,,1.2,100
+Knight/Evolution,3,1.2 sec,0.5 sec,Medium (60),1 sec,Melee: Medium (1.2),,Ground,x1,Ground,Troop,Common,11,"1,766",202,,168,,,,,,,,,,,,,,,,,,,,,,,,,1.2,100
+Knight/Hero,3,1.2 sec,0.5 sec,Medium (60),1 sec,Melee: Medium (1.2),,Ground,x1,Ground,Troop,Common,11,"1,766",202,,168,,,,,,,,,,,819,,,,,,,,,,,,,,1.2,100
+Minion Horde,5,1.1 sec,0.5 sec,Fast (90),1 sec,2.5,1000,Air & Ground,x6,Air,Troop,Common,11,230,107,,97,,,,,,,,,,,,,,,,,,,,,,,,,2.5,200
+Minions,3,1.1 sec,0.5 sec,Fast (90),1 sec,2.5,1000,Air & Ground,x3,Air,Troop,Common,11,230,107,,97,,,,,,,,,,,,,,,,,,,,,,,,,2.5,200
+Royal Giant,6,1.7 sec,0.9 sec,Slow (45),1 sec,5,1000,Buildings,x1,Ground,Troop,Common,11,"3,164",307,,180,,,,,,,,,,,,,,,,,,,,,,,,,5,100
+Royal Giant/Evolution,6,1.7 sec,0.9 sec,Slow (45),1 sec,5,1000,Buildings,x1,Ground,Troop,Common,11,"3,164",307,,180,,,,,,,,,,,,,,,,,,,,,,,,81,5,100
+Royal Recruits,7,1.3 sec,0.5 sec,Medium (60),1 sec,Melee: Long (1.6),,Ground,x6,Ground,Troop,Common,11,547,133,,102,,,,,,,,,,,240,,,,,,,,,,,,,,1.6,100
+Royal Recruits/Evolution,7,1.3 sec,0.5 sec,Medium (60),1 sec,Melee: Long (1.6),,Ground,x6,Ground,Troop,Common,11,547,133,,102,,,,,,,,,,,240,266,,,,,,,,,,,,,1.6,100
+Skeleton Dragons,4,1.9 sec,0.4 sec,Fast (90),1 sec,3.5,500,Air & Ground,x2,Air,Troop,Common,11,560,,,84,,,0.8,161,,,,,,,,,,,,,,,,,,,,,3.5,200
+Skeletons,1,1.1 sec,0.5 sec,Fast (90),1 sec,Melee: Short (0.5),,Ground,x3,Ground,Troop,Common,11,81,81,,81,,,,,,,,,,,,,,,,,,,,,,,,,0.5,100
+Skeletons/Evolution,1,1.1 sec,0.5 sec,Fast (90),1 sec,Melee: Short (0.5),,Ground,x3,Ground,Troop,Common,11,81,81,,81,,,,,,,,,,,,,,,,,,,,,,,,,0.5,100
+Spear Goblins,2,1.7 sec,0.5 sec,Very Fast (120),1 sec,5,500,Air & Ground,x3,Ground,Troop,Common,11,133,81,,47,,,,,,,,,,,,,,,,,,,,,,,,,5,200
